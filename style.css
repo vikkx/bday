@@ -1,0 +1,78 @@
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', system-ui;
+    color: white;
+    background: linear-gradient(#a2d2ff, #EFB0C9);
+    font-size: larger;
+}
+#bf-img {
+    width: 200px;
+    border-radius: 50%;
+    border: 9px solid #ffafcf;
+}
+h1, h2, h3, h4, p {
+    text-shadow: 0px 0px 3px black;
+}
+#bday-date {
+    text-shadow: 0px 0px 3px black;
+    background: #EFB0C9;
+    padding: 10px 15px;
+    border-radius: 7px;
+}
+#bday-age {
+    text-shadow: 0px 0px 3px black;
+    background: #EFB0C9;
+    padding: 10px 15px;
+    border-radius: 7px;
+    margin-bottom: 0px;
+    margin-top: 30px;
+}
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.birthday-txt {
+    margin-bottom: 10px;
+}
+#subtitle {
+    margin-top: 0;
+}
+.birthday-image {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background: url(/Fullstack/Birthday/vzSqpRk.jpg);
+    background-size: cover;
+}
+#birthday-image-1:hover {
+    background: url(https://media1.tenor.com/m/aACtrJmVYMgAAAAd/twerk.gif);
+    background-size: cover;
+}
+#birthday-image-2:hover {
+    background: url(https://tenor.com/view/sad-bruh-quandledingleberry-rengoku-death-gif-25069244);
+    background-size: cover;
+}
+#birthday-image-3:hover {
+    background: url(https://cdn.discordapp.com/attachments/1423004283233894503/1432099052350083112/image.png?ex=68ffd1ad&is=68fe802d&hm=e46d7a97bc528c33dfa788895399521b205b63fe1ccd11ae1be43f9052f93a8d&);
+    background-size: cover;
+}
+#birthday-image-4:hover {
+    background: url(https://media1.tenor.com/m/olR4O4XPfZIAAAAd/flight-does.gif);
+    background-size: cover;
+}
+#birthday-image-5:hover {
+    background: url(https://media1.tenor.com/m/Pqvy8BwHAqMAAAAd/%D8%B9%D9%84%D9%89-%D8%B2%D9%88%D8%A8%D9%8A.gif);
+    background-size: cover;
+}
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
